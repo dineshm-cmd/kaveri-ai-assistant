@@ -1,0 +1,37 @@
+product_id,product_name,category,list_price
+P01,Banana Fibre Basket,Coir & Natural,6.71
+P02,Coco Peat Grow Bag,Coir & Natural,2.93
+P03,Coir Doormat,Coir & Natural,6.02
+P04,Coir Pith Block,Coir & Natural,2.59
+P05,Jute Shopping Bag,Coir & Natural,2.44
+P06,Alphonso Mango Pulp,Food,3.18
+P07,Basmati Rice,Food,2.07
+P08,Jaggery Powder,Food,1.42
+P09,Moringa Powder,Food,7.21
+P10,Bell Metal Lamp,Handicrafts,31.71
+P11,Brass Diya,Handicrafts,8.55
+P12,Tanjore Painting,Handicrafts,62.72
+P13,Terracotta Vase,Handicrafts,12.88
+P14,Wooden Elephant,Handicrafts,19.59
+P15,Leather Belt,Leather,12.76
+P16,Leather Handbag,Leather,47.55
+P17,Leather Sandals,Leather,19.02
+P18,Cinnamon Sticks,Spices,10.47
+P19,Coriander Seeds,Spices,3.98
+P20,Fenugreek Seeds,Spices,3.53
+P21,Green Cardamom,Spices,26.44
+P22,Guntur Red Chilli,Spices,5.43
+P23,Malabar Black Pepper,Spices,10.93
+P24,Mustard Seeds,Spices,3.34
+P25,Nutmeg,Spices,14.26
+P26,Turmeric Fingers,Spices,4.79
+P27,Arabica Coffee Beans,Tea & Coffee,17.12
+P28,Assam CTC Tea,Tea & Coffee,7.37
+P29,Filter Coffee Powder,Tea & Coffee,12.70
+P30,Green Tea,Tea & Coffee,15.75
+P31,Masala Chai Blend,Tea & Coffee,11.56
+P32,Nilgiri Black Tea,Tea & Coffee,11.67
+P33,Robusta Coffee Beans,Tea & Coffee,9.95
+P34,Cotton Towel,Textiles,5.64
+P35,Linen Table Runner,Textiles,13.03
+P36,Silk Scarf,Textiles,21.06
